@@ -79,7 +79,7 @@ export function buildCutPlanPdf(JsPdf, { placements, overviewPng, completeKits, 
   const fabricWidthMm = fabric.widthCm * 10; const fabricHeightMm = fabric.heightCm * 10;
   const pdf = new JsPdf({ orientation: 'portrait', unit: 'mm', format: 'a4' });
 
-  pdf.setFontSize(16); pdf.text('ReTiss — patron papier, taille réelle', 15, 18);
+  pdf.setFontSize(16); pdf.text('SmartNest — patron papier, taille réelle', 15, 18);
   const outlines = placements.map((placement) => ({ placement, polygon: outlineMm(placement, cellMm) }));
   const { tiles } = computeTiles({ fabricWidthMm, fabricHeightMm, margin });
   const printed = usedTiles(tiles, outlines.map(({ polygon }) => polygon));
@@ -108,7 +108,7 @@ export function buildCutPlanPdf(JsPdf, { placements, overviewPng, completeKits, 
       }
     }
     drawCropMarks(pdf, margin, margin, tile.width, tile.height);
-    pdf.setFontSize(8); pdf.text(`ReTiss — page L${tile.row + 1}C${tile.column + 1} — échelle 1:1`, 15, A4.height - 4);
+    pdf.setFontSize(8); pdf.text(`SmartNest — page L${tile.row + 1}C${tile.column + 1} — échelle 1:1`, 15, A4.height - 4);
   }
   return pdf;
 }

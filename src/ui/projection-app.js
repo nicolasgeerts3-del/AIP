@@ -166,7 +166,7 @@ function draw() {
     context.textAlign = 'start';
   } else {
     context.fillStyle = '#8a8a8a'; context.font = '18px Manrope, system-ui, sans-serif'; context.textAlign = 'center';
-    context.fillText('En attente du plan : lance « Calculer le plan de découpe » dans ReTiss', width / 2, height / 2);
+    context.fillText('En attente du plan : lance « Calculer le plan de découpe » dans SmartNest', width / 2, height / 2);
     context.textAlign = 'start';
   }
 

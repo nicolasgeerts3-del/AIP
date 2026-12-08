@@ -55,5 +55,5 @@ export function startServer(root, port = 8000) {
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const root = fileURLToPath(new URL('../..', import.meta.url));
   const { url } = await startServer(root, Number(process.env.PORT) || 8000);
-  console.log(`ReTiss disponible sur ${url} (Ctrl+C pour arrêter)`);
+  console.log(`SmartNest disponible sur ${url} (Ctrl+C pour arrêter)`);
 }

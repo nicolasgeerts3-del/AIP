@@ -1,6 +1,6 @@
-# Mettre ReTiss en ligne sur Vercel
+# Mettre SmartNest en ligne sur Vercel
 
-ReTiss est un site statique : il n'y a rien à compiler. Vercel sert directement les fichiers du dépôt, en HTTPS. C'est d'ailleurs indispensable pour la caméra : un navigateur ne donne accès à la caméra qu'en HTTPS ou sur `localhost`.
+SmartNest est un site statique : il n'y a rien à compiler. Vercel sert directement les fichiers du dépôt, en HTTPS. C'est d'ailleurs indispensable pour la caméra : un navigateur ne donne accès à la caméra qu'en HTTPS ou sur `localhost`.
 
 ## Ce qui est déjà prêt dans le dépôt
 

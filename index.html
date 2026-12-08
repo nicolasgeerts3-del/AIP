@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ReTiss | Imbrication textile</title>
+  <title>SmartNest | Imbrication textile</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" integrity="sha512-qZvrmS2ekKPF2mSznTQsxqPgnpkI4DNTlrdUmTzrDgektczlKNRRhy5X5AAOnx5S09ydFYWWNSfcEqDTTHgtNA==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
 </head>
@@ -12,7 +13,7 @@
   <!-- Revue d’ergonomie D-42 à D-53 (campagne tests/usability.js) : barre fixe avec les étapes et le guidage. -->
   <header class="topbar" id="topbar">
     <div class="topbar-row">
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">R</span><span class="brand-name">ReTiss</span></a>
+      <a class="brand" href="#top"><img class="brand-mark" src="logo.svg" alt="" aria-hidden="true"><span class="brand-name">SmartNest</span></a>
       <nav class="stepper" aria-label="Étapes">
         <button class="step" id="stepCapture" type="button" data-target="step1" aria-current="step"><span class="step-num">1</span><b>Photo</b></button><i aria-hidden="true"></i>
         <button class="step" id="stepAnalyze" type="button" data-target="step2" disabled><span class="step-num">2</span><b>Taches</b></button><i aria-hidden="true"></i>
@@ -24,7 +25,7 @@
   <main id="top">
     <section class="intro">
       <h1>Découpe ton tissu sans les taches</h1>
-      <p class="intro-copy">Photographie le tissu, vérifie les taches repérées, choisis ton patron : ReTiss place les pièces en évitant les défauts et les projette sur le tissu, sur <span id="fabricIntro">3,00 m × 4,50 m</span>.</p>
+      <p class="intro-copy">Photographie le tissu, vérifie les taches repérées, choisis ton patron : SmartNest place les pièces en évitant les défauts et les projette sur le tissu, sur <span id="fabricIntro">3,00 m × 4,50 m</span>.</p>
     </section>
 
     <section class="panel step-panel" id="step1" aria-labelledby="step1Title">
@@ -160,7 +161,7 @@
       </ul>
     </section>
   </dialog>
-  <footer><span>ReTiss / prototype ECAM · AIP</span><span>Vérifier le tissu avant découpe</span></footer>
+  <footer><span>SmartNest / prototype ECAM · AIP</span><span>Vérifier le tissu avant découpe</span></footer>
   <script src="src/ui/startup-check.js"></script>
   <script type="module" src="app.js"></script>
 </body>

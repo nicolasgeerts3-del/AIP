@@ -692,7 +692,7 @@ async function exportPdf() {
       placements: state.plan.placements, overviewPng: ui.resultCanvas.toDataURL('image/jpeg', 0.85), // D-64 : JPEG, le PNG de la photo pesait près de 10 Mo
       completeKits: state.plan.stats.completeKits, kitLabel: state.plan.model.many, fabric: state.fabric, cellMm: CELL_MM, colors: state.plan.model.colors
     });
-    pdf.save('retiss-patron-papier.pdf');
+    pdf.save('smartnest-patron-papier.pdf');
     setStatus(`Patron papier prêt : ${pdf.getNumberOfPages() - 1} feuilles A4 à imprimer à 100 % et à assembler (plan d’assemblage en 1re page). Avec le projecteur, cette étape est inutile.`);
   } finally {
     ui.downloadButton.disabled = !state.plan?.placements.length;

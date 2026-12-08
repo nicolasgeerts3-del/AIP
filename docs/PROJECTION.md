@@ -1,6 +1,6 @@
 # Projeter le plan de découpe sur le tissu
 
-Ce guide explique comment installer un projecteur au-dessus de la table de coupe, le relier à l'ordinateur et projeter les patrons imbriqués par ReTiss directement sur le tissu, pour découper au cutter en suivant les contours.
+Ce guide explique comment installer un projecteur au-dessus de la table de coupe, le relier à l'ordinateur et projeter les patrons imbriqués par SmartNest directement sur le tissu, pour découper au cutter en suivant les contours.
 
 ## 1. Matériel
 
@@ -52,7 +52,7 @@ Le sans-fil (Miracast : **Win + K**, ou un kit HDMI sans fil) fonctionne pour un
 ### Windows
 
 1. Branche le câble, allume le projecteur et choisis sa bonne entrée (HDMI 1, HDMI 2…).
-2. **Win + P → Étendre**. Ne choisis pas « Dupliquer » : l'interface de ReTiss reste sur l'ordinateur, la projection va sur le projecteur.
+2. **Win + P → Étendre**. Ne choisis pas « Dupliquer » : l'interface de SmartNest reste sur l'ordinateur, la projection va sur le projecteur.
 3. **Paramètres → Système → Écran** : sélectionne l'écran du projecteur, mets sa résolution native (mention « recommandé »), **mise à l'échelle 100 %** et orientation **Paysage**.
 4. **Paramètres → Système → Alimentation** : écran et mise en veille sur **Jamais** pendant la séance.
 5. Active **Ne pas déranger** pour qu'aucune notification ne s'affiche sur le tissu.
@@ -60,7 +60,7 @@ Le sans-fil (Miracast : **Win + K**, ou un kit HDMI sans fil) fonctionne pour un
 ### Projecteur
 
 - **Mise au point** nette sur le plan de la table.
-- **Correction trapézoïdale (keystone) automatique et zoom numérique désactivés** : ils dégradent la résolution, et le calibrage de ReTiss corrige la déformation plus précisément.
+- **Correction trapézoïdale (keystone) automatique et zoom numérique désactivés** : ils dégradent la résolution, et le calibrage de SmartNest corrige la déformation plus précisément.
 - Mode de rapport d'aspect « natif » ou « 1:1 », **overscan désactivé**.
 - Mode d'installation (« plafond », « arrière ») : sans importance, le calibrage accepte une image retournée ou en miroir.
 - Lumière ambiante tamisée, pas de lampe directe sur la table.
@@ -79,7 +79,7 @@ Elle s'adapte à la résolution du projecteur. Le calibrage est enregistré par 
 ## 5. Procédure de découpe
 
 1. Pose le tissu à plat, bien tendu, sur la table. Il ne doit plus bouger jusqu'à la fin.
-2. Dans ReTiss : photo, recadrage 4 coins, analyse, choix du modèle et de la matière, **Calculer le plan de découpe**.
+2. Dans SmartNest : photo, recadrage 4 coins, analyse, choix du modèle et de la matière, **Calculer le plan de découpe**.
 3. Clique **▶ Projeter sur le tissu**. Une fenêtre s'ouvre : fais-la glisser sur l'écran du projecteur, puis appuie sur **F** (plein écran). Sur Chrome ou Edge, **F** peut aussi l'envoyer directement sur le projecteur, après autorisation.
 4. **Calibrage** : fais glisser les poignées **1 à 4** sur les 4 coins réels du tissu. La poignée 1 correspond au coin haut-gauche du plan (celui de la photo recadrée), les suivantes tournent dans le sens horaire. Pour l'ajustement fin : **Tab** sélectionne un coin, les **flèches** le déplacent d'un pixel (Maj + flèches : 10 px).
 5. **Vérification** : au mètre ruban, le carré témoin doit mesurer 10 cm et les carreaux du quadrillage 50 cm. Les contours doivent tomber aux mêmes endroits que les taches réelles.
@@ -87,7 +87,7 @@ Elle s'adapte à la résolution du projecteur. Le calibrage est enregistré par 
    **Découpe guidée** : **G** met une seule pièce en avant, dans un ordre qui limite les allers-retours autour de la table. **Espace** la coche comme coupée et passe à la suivante ; **N** / **P** (ou → / ←) changent de pièce. **K** fait défiler les couleurs de trait, dont « pièces » (une couleur par type de pièce, comme à l’écran).
 7. Si le tissu ou le projecteur bouge : recommence l'étape 4, ou appuie sur **R** pour repartir du calibrage par défaut.
 
-ReTiss efface aussitôt les contours projetés si le plan change dans la fenêtre principale (masque retouché, autre tissu…) : on ne découpe jamais selon un plan périmé.
+SmartNest efface aussitôt les contours projetés si le plan change dans la fenêtre principale (masque retouché, autre tissu…) : on ne découpe jamais selon un plan périmé.
 
 ## 6. Précision et sécurité
 

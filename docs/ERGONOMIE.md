@@ -1,6 +1,6 @@
 # Campagne de tests d'ergonomie
 
-Objectif : qu'une personne qui ouvre ReTiss pour la première fois sache **quoi faire, où, et pourquoi**, sans explication, sur ordinateur comme sur téléphone.
+Objectif : qu'une personne qui ouvre SmartNest pour la première fois sache **quoi faire, où, et pourquoi**, sans explication, sur ordinateur comme sur téléphone.
 
 La campagne est automatisée : `npm run test:usability` rejoue la prise en main dans Chrome/Edge headless, sur un ordinateur portable (1366 × 768) et sur un téléphone (390 × 844), avec une photo de synthèse et la vraie photo du dépôt (`phot tache/`). Chaque critère est mesurable : position à l'écran, éléments recouverts, tailles, contrastes, nombre d'actions. Ajouter `USABILITY_SHOTS=dossier` pour garder des captures d'écran de chaque moment clé.
 

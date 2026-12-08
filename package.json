@@ -1,5 +1,5 @@
 {
-  "name": "retiss-aip",
+  "name": "smartnest-aip",
   "private": true,
   "description": "AIP — détection de taches sur tissu, nesting de patrons et plan de découpe",
   "type": "module",

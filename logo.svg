@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SmartNest">
+  <rect width="64" height="64" rx="14" fill="#1e2a4a"/>
+  <g stroke-linejoin="round" stroke-width="2">
+    <path d="M13 13 H29 L27 27 L13 29 Z" fill="#f07b3f" stroke="#f07b3f"/>
+    <path d="M32 13 H51 V25 L30 29 Z" fill="#35c2b1" stroke="#35c2b1"/>
+    <path d="M13 32 L28 30 L30 51 H13 Z" fill="#f4efe6" stroke="#f4efe6"/>
+    <path d="M31 32 L51 28 V51 H33 Z" fill="#a9c3ea" stroke="#a9c3ea"/>
+  </g>
+  <circle cx="45.5" cy="45.5" r="2.6" fill="#e2553b"/>
+</svg>
